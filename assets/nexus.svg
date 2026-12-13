@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-labelledby="title desc">
+<title id="title">NEXUS</title><desc id="desc">NEXUS section</desc>
+<defs><linearGradient id="ink" x1="0" y1="0" x2="28" y2="29" gradientUnits="userSpaceOnUse"><stop stop-color="#2196e9"/><stop offset="1" stop-color="#466fee"/></linearGradient></defs>
+<g fill="none" stroke="url(#ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 24V10L10 6l12 18 5.5-4V6" stroke-width="3.15"/><path d="M4.5 10 16 3l11.5 7m-23 12L16 29l11.5-7" opacity=".64" stroke-width="1.75"/></g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-labelledby="title desc">
+<title id="title">Engineering Philosophy</title><desc id="desc">Engineering Philosophy section</desc>
+<defs><linearGradient id="ink" x1="0" y1="0" x2="28" y2="29" gradientUnits="userSpaceOnUse"><stop stop-color="#2196e9"/><stop offset="1" stop-color="#466fee"/></linearGradient></defs>
+<g fill="none" stroke="url(#ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.6 9.5 3 16l6.6 6.5m12.8-13L29 16l-6.6 6.5M19.2 5l-6.4 22" stroke-width="2.7"/></g>
+</svg>
